@@ -7,9 +7,9 @@
     "packages/*"
   ],
   "scripts": {
-    "build": "turbo run build",
-    "build:platform": "turbo run build --filter=!auto",
-    "build:auto": "turbo run build --filter=!demo-platform",
+    "build": "node init && turbo run build",
+    "build:platform": "node init && turbo run build --filter=!auto",
+    "build:auto": "node init && turbo run build --filter=!demo-platform",
     "platform": "turbo run dev --parallel --filter=demo-platform",
     "auto": "turbo run dev --parallel --filter=auto",
     "lint": "turbo run lint",

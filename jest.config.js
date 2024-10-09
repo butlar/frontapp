@@ -9,4 +9,4 @@ module.exports = {
     '^.+\\.tsx?$': 'esbuild-jest',
     '^.+\\.jsx?$': 'esbuild-jest',
   },
-}
+};

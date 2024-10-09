@@ -5,8 +5,8 @@
   "types": "./dist/index.d.ts",
   "license": "MIT",
   "scripts": {
-    "build": "tsc --p tsconfig.json",
-    "dev": "yarn build -w --incremental"
+    "build": "node init && tsc --p tsconfig.json",
+    "dev": "node init && yarn build -w --incremental"
   },
   "dependencies": {
     "@xcart/storefront": "*",
